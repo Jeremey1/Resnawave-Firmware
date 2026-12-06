@@ -3,8 +3,8 @@
   "dual_size": "6220080",
   "dual_sha256": "8519b74a3952eed3bb05a265c5647f952b08feaa6389b6a7b50ccc0736cb37fe",
   "dual_version": "11.2",
-  "single_url": "https://raw.githubusercontent.com/Jeremey1/Resnawave-Firmware/main/nextion_single.tft?sha256=09741e5dc20a3d8d4ff9b072f9fbaad69b35a8feb9bfc95650684fe897bc33eb",
-  "single_size": "11680928",
-  "single_sha256": "09741e5dc20a3d8d4ff9b072f9fbaad69b35a8feb9bfc95650684fe897bc33eb",
-  "single_version": "1.7"
+  "single_url": "https://raw.githubusercontent.com/Jeremey1/Resnawave-Firmware/main/nextion_single.tft?sha256=9d8efdb8589916bd6d5a4a6c038e5004fdb9335669f176fcefe6ef44beaabde5",
+  "single_size": "11680924",
+  "single_sha256": "9d8efdb8589916bd6d5a4a6c038e5004fdb9335669f176fcefe6ef44beaabde5",
+  "single_version": "1.8"
 }
